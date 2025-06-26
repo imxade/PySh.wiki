@@ -95,7 +95,7 @@ pip install git+https://codeberg.org/zz/PySh
 
 ### 📁 Option 2: Manual
 
-* Download [`pysh/main.py`](../pysh/main.py)
+* Download [`pysh/main.py`](../tree/main/pysh/main.py)
 * Double-click to run it, or launch via terminal:
 
 ```bash
