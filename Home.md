@@ -1,5 +1,4 @@
 
-
 **Pysh** is a cross platform basic shell and python repl, tab completion command chainging and more
 
 .. raw:: html
@@ -15,9 +14,13 @@
    *  -  .. code-block:: shell
 
              $ echo hi > out
-            $ cat out | head -n 5 | grep "o"
+$ tail -f out | head -n 1 | wc
+      1       1       3
             out
-
+l$ s | grep "p"
+Pipfile
+Pipfile.lock
+pysh
 
       -  .. code-block:: python
 
@@ -49,6 +52,8 @@
   - readline mainly for line-editing (tab completion)
   - rest is handles by os
 
+- no global variables
+- 
 
 ## shell builtins:
   - cd
