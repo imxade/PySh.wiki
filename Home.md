@@ -1,4 +1,3 @@
-
 ---
 
 ## 🐚 Pysh
@@ -68,7 +67,7 @@ hi
 * ✅ Synchronous, no globals
 * ✅ Minimal dependencies:
 
-  * `readline` for line-editing (on UNIX)
+  * `readline` for line-editing (eg: Tab completion)
   * `os` handles shell operations
   * Avoiding `subprocess` was tough
 
