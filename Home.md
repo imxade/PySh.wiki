@@ -95,7 +95,7 @@ pip install git+https://codeberg.org/zz/PySh
 
 ### 📁 Option 2: Manual
 
-* Download [`pysh/script.py`](https://codeberg.org/zz/PySh/src/branch/main/pysh/script.py)
+* Download [`pysh/main.py`](../pysh/main.py)
 * Double-click to run it, or launch via terminal:
 
 ```bash
