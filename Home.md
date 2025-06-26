@@ -1,4 +1,3 @@
-
 **Pysh** is a cross platform basic shell and python repl, tab completion command chainging and more
 
 .. raw:: html
@@ -13,6 +12,9 @@
 
    *  -  .. code-block:: shell
 
+$ cd
+$ pwd
+/home/user
              $ echo hi > out
 $ tail -f out | head -n 1 | wc
       1       1       3
@@ -22,6 +24,9 @@ Pipfile
 Pipfile.lock
 pysh
 
+$ cd
+$ pwd
+C:\Users\User 
       -  .. code-block:: python
 
             $ import os
@@ -48,11 +53,12 @@ pysh
 - pipe line chaining
 
 - synchronous 
+- no global variables
 - minimum dependencies
   - readline mainly for line-editing (tab completion)
   - rest is handles by os
+  - avoiding subprocess was tough
 
-- no global variables
 - 
 
 ## shell builtins:
