@@ -1,10 +1,10 @@
 ---
 
-## 🐚 Pysh
+# 🐚 Pysh
 
 **Pysh** is a cross-platform shell and Python REPL hybrid supporting tab completion, pipeline chaining, redirection, and more.
 
-It behaves like a basic shell **and** a live Python interpreter, all in one terminal.
+It behaves like a basic shell and a live Python interpreter, all in one terminal.
 
 ---
 
@@ -12,102 +12,114 @@ It behaves like a basic shell **and** a live Python interpreter, all in one term
 
 ### 🖥 Pysh as a Shell
 
-```shell
+```sh
 $ cd
 $ pwd
 /home/user
 
-$ echo hi > out
-$ tail -f out | head -n 1 | wc
+$ echo \
+> hi \
+> out
+
+$ tail -f out |
+> head -n 1 |
+> wc
       1       1       3
 
-$ l | grep "p"
+$ ls | 
+> grep "p" &&
+> echo "done"
 Pipfile
 Pipfile.lock
 pysh
+done
+````
 
-$ cd
-$ pwd
-C:\Users\User
-```
+---
 
 ### 🐍 Pysh as Python
 
-```python
+```py
 $ import os
+
 $ 2 + 2
 4
 
-$ l = [i for i in range(3)]
+$ def greet(name):
+>     print("Hello", name)
+> 
+$ greet("World")
+Hello World
+
+$ l = [i * i for i in range(input("n: ")]
+n: 5
 $ l
-[0, 1, 2]
+[0, 1, 4, 9, 16]
 
-$ i = int(input("a: ") + input("b: "))
-a: 1
-b: 2
-$ i
-12
-
-$ def hi(): print("hi")
-$ hi()
-hi
+$ path = os.path.join(os.getcwd(), "test.txt")
+$ path
+/home/user/test.txt
 ```
 
 ---
 
 ## ✨ Features
 
-* ✅ <kbd>Ctrl</kbd> + <kbd>D</kbd> to exit
-* ✅ Tab completion
-* ✅ History persistence
-* ✅ Arrow key navigation
-* ✅ Shell-style output redirection
-* ✅ Pipeline chaining (`|`)
-* ✅ Embedded Python REPL
-* ✅ Synchronous, no globals
-* ✅ Minimal dependencies:
+* ✅ **Multiline input** with automatic continuation for:
 
-  * `readline` for line-editing (eg: Tab completion)
-  * `os` handles shell operations
-  * Avoiding `subprocess` was tough
+  * Unclosed quotes/brackets
+  * Pipes and logic operators
+  * Python blocks ending in `:`
+* ✅ **Command chaining**: `cmd1 | cmd2 | cmd3`
+* ✅ **Logic operations**: `&&`, `||`, `&`
+* ✅ **Variable substitution**: `$VAR`, `${VAR}`
+* ✅ **Tab completion** for builtins and binaries
+* ✅ **Command history** persistence
+* ✅ **Redirection support**: `>`, `>>`, `2>`, `&>`
+* ✅ **Windows PowerShell** integration (cmdlets + aliases)
+* ✅ **REPL with retained Python variables**
+* ✅ **Single-process, synchronous execution**
+* ✅ **Minimal dependencies**: only `os`, `readline`, `subprocess` (for PowerShell)
 
 ---
 
 ## ⚙️ Built-in Shell Commands
 
-| Command   | Description                     |
-| --------- | ------------------------------- |
-| `cd`      | Change directory                |
-| `echo`    | Print                   |
-| `exit`    | Exit the shell                  |
-| `history` | View shell command history      |
-| `pwd`     | Print current working directory |
-| `type`    | Show command location            |
+| Command   | Description                          |
+| --------- | ------------------------------------ |
+| `cd`      | Change directory                     |
+| `echo`    | Print text                           |
+| `exit`    | Exit shell                           |
+| `pwd`     | Print current working directory      |
+| `history` | View or manage command history       |
+| `type`    | Identify command type (builtin, bin) |
+| `env`     | Show environment variables           |
+| `unset`   | Remove environment variables         |
 
+---
 
-## 📦 Install
+## 📦 Installation
 
-### 🔧 Option 1: Pip (recommended)
+### Option 1: Via pip (Recommended)
 
 ```bash
 pip install git+https://codeberg.org/zz/PySh
 ```
 
-### 📁 Option 2: Manual
+### Option 2: Manual
 
-* Download [`pysh/main.py`](../tree/main/pysh/main.py)
-* Double-click to run it, or launch via terminal:
+- Download *pysh/main.py*
+- Double-click to run it, or launch via terminal:
 
-```bash
+```
 python pysh/script.py
 ```
 
 ---
 
+
 ## 🤝 Contributions
 
-Contributions, ideas, and pull requests are welcome!
-
-Feel free to open issues for bugs or feature suggestions.
+Pull requests, suggestions, and issue reports are welcome!
 
 ---
