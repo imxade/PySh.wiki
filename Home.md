@@ -4,7 +4,7 @@
 
 It behaves like a basic shell and a live Python interpreter, all in one terminal.
 
-###### GitHub: [Mirror](https://github.com/imxade/PySh/wiki)
+###### CodeBerg: [Mirror](https://codeberg.org/zz/PySh/wiki)
 
 ---
 
