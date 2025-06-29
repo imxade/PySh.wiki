@@ -1,10 +1,10 @@
----
-
 # 🐚 Pysh
 
-**Pysh** is a cross-platform shell and Python REPL hybrid supporting tab completion, pipeline chaining, redirection, and more.
+**Pysh** is a cross-platform shell and Python REPL hybrid supporting tab completion, concurrent pipeline chaining, redirection, and more.
 
 It behaves like a basic shell and a live Python interpreter, all in one terminal.
+
+###### GitHub: [Mirror](https://github.com/imxade/PySh/wiki)
 
 ---
 
@@ -63,23 +63,23 @@ $ path
 
 ---
 
-## ✨ Features
+## ✨ Features & Traits
 
-* ✅ **Multiline input** with automatic continuation for:
+| **Feature**                 | **Description**                                                                 |
+| --------------------------- | ------------------------------------------------------------------------------- |
+| **Tab Completion**          | Auto-completes commands and builtins; supports Windows cmdlets and aliases      |
+| **Multiline Input**         | Supports input continuation using quotes, brackets, line-end `\`, and colons    |
+| **Command Chaining**        | Pipeline (`\|`) support with proper tokenization and cross-command piping       |
+| **Logical Operators**       | Supports `\&\&`, `\|\|`, and background `\&` operations                         |
+| **Persistent History**      | Session history saved and loaded via `readline`                                 |
+| **Output Redirection**      | Supports `>`, `2>`, `\&>`, `>>` and variations for redirection and append       |
+| **Quoted Argument Parsing** | Custom tokenizer preserves quotes and handles escape sequences                  |
+| **Variable Substitution**   | Expands `$VAR` and `${VAR}` within commands using current environment           |
+| **Built-in Commands**       | Implements shell builtins: `cd`, `pwd`, `echo`, `exit`, `history`, `type`, etc. |
+| **Synchronous Execution**   | Avoids subprocess/thread complexity; all commands run in a single event loop    |
+| **Portable Architecture**   | Uses only `os`, `readline`, and `subprocess`; no third-party libraries          |
+| **Windows Compatibility**   | Recognizes and runs PowerShell cmdlets and aliases natively via `$PATH`         |
 
-  * Unclosed quotes/brackets
-  * Pipes and logic operators
-  * Python blocks ending in `:`
-* ✅ **Command chaining**: `cmd1 | cmd2 | cmd3`
-* ✅ **Logic operations**: `&&`, `||`, `&`
-* ✅ **Variable substitution**: `$VAR`, `${VAR}`
-* ✅ **Tab completion** for builtins and binaries
-* ✅ **Command history** persistence
-* ✅ **Redirection support**: `>`, `>>`, `2>`, `&>`
-* ✅ **Windows PowerShell** integration (cmdlets + aliases)
-* ✅ **REPL with retained Python variables**
-* ✅ **Single-process, synchronous execution**
-* ✅ **Minimal dependencies**: only `os`, `readline`, `subprocess` (for PowerShell)
 
 ---
 
@@ -108,7 +108,7 @@ pip install git+https://codeberg.org/zz/PySh
 
 ### Option 2: Manual
 
-- Download *pysh/main.py*
+- Download **pysh/main.py**
 - Double-click to run it, or launch via terminal:
 
 ```
@@ -122,4 +122,3 @@ python pysh/script.py
 
 Pull requests, suggestions, and issue reports are welcome!
 
----
