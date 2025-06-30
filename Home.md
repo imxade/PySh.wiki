@@ -35,6 +35,8 @@ pysh
 done
 ````
 
+> **Note** On **Windows**, tab completion should always be used with commands because executables do not work without their file extensions.
+
 ---
 
 ### 🐍 Pysh as Python
